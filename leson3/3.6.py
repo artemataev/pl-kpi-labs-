@@ -1,3 +1,5 @@
+# Знайти суму елементів із непарними індексами.
+
 import random
 k=0
 b = [random.randint(-50, 50) for i in range(15)]
